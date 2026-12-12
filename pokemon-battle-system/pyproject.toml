@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pokemon-battle-system"
+version = "0.1.0"
+description = "Sistema de gestión y simulación de batallas de Pokémon usando POO y pandas."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pandas>=2.0.0",
+]
+
+[project.scripts]
+pokemon-battle = "pokemon_battle.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
